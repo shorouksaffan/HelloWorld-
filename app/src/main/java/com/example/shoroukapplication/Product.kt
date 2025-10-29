@@ -2,14 +2,12 @@ package com.example.shoroukapplication
 
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
-
-
 @Serializable
 data class Product(
-    val id: Int,
-    val title: String,
-    val price: Double,
-    val description: String,
+    @SerialName("itemName") val title: String,
     val category: String,
-    val image: String,
+    val description: String,
+    val sort: String,
+    val price: String,
+    val image: String
 )

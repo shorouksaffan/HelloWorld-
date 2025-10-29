@@ -23,7 +23,6 @@ class ProductAdapter(
                 .load(product.image)
                 .centerCrop()
                 .into(binding.imgProduct)
-
             binding.root.setOnClickListener {
                 onItemClick(product)
             }

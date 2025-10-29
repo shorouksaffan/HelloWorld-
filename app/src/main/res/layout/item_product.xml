@@ -19,6 +19,7 @@
             <ImageView
                 android:id="@+id/imgProduct"
                 android:layout_width="100dp"
+                android:background="#ccc"
                 android:layout_height="100dp"
                 android:scaleType="centerCrop" />
 

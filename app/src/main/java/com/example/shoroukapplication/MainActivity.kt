@@ -32,8 +32,7 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun setupRecycler() {
-        adapter = ProductAdapter(mutableListOf()) { product ->
-            openDetail(product)
+        adapter = ProductAdapter(mutableListOf()) {
         }
         binding.recyclerView.layoutManager = LinearLayoutManager(this)
         binding.recyclerView.adapter = adapter
@@ -51,16 +50,5 @@ class MainActivity : AppCompatActivity() {
             binding.tvError.visibility = if (err != null) android.view.View.VISIBLE else android.view.View.GONE
             binding.tvError.text = err ?: ""
         }
-    }
-
-    private fun openDetail(product: Product) {
-        val intent = Intent(this, DetailActivity::class.java).apply {
-            putExtra("product_id", product.id)
-            putExtra("product_title", product.title)
-            putExtra("product_desc", product.description)
-            putExtra("product_price", product.price)
-            putExtra("product_image", product.image)
-        }
-        startActivity(intent)
     }
 }

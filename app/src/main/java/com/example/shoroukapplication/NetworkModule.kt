@@ -1,4 +1,5 @@
 package com.example.shoroukapplication
+
 import com.jakewharton.retrofit2.converter.kotlinx.serialization.asConverterFactory
 import kotlinx.serialization.json.Json
 import okhttp3.MediaType.Companion.toMediaType
@@ -7,7 +8,7 @@ import okhttp3.logging.HttpLoggingInterceptor
 import retrofit2.Retrofit
 
 object NetworkModule {
-    private const val BASE_URL = "https://fakestoreapi.com/"
+    private const val BASE_URL = "https://560057.youcanlearnit.net/services/json/"
 
     private val json = Json {
         ignoreUnknownKeys = true
